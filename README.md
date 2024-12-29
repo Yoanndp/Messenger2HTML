@@ -7,7 +7,7 @@
 ## Usage  
 1. Export your Facebook Messenger data.  
 2. Place your json file in the project directory.  
-3. Run the script (edit the last line to fit your file naming).
+3. Run the script (edit the last line to match your file naming convention).
 4. Open the generated html file in your browser to view the conversation.
 
 ---
